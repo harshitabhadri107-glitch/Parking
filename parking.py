@@ -1,5 +1,6 @@
 vehicle=int(input("enter the type of vehicle:"))
 hours=int(input("enter the parking hours:"))
+number=int(input("enter the numvber of the vehicle:"))
 if vehicle == 2:
     fee= hours*20
 elif vehicle == 4:
@@ -13,3 +14,4 @@ else:
 print("vehicle type:",vehicle)
 print("parking hours:",hours)
 print("parking fee:",fee)
+print("vehicle number:",number)
